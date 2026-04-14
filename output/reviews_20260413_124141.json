@@ -1,0 +1,44 @@
+[
+  {
+    "author": "Sarah M.",
+    "rating": 5,
+    "date": "January 12, 2024",
+    "title": "Absolutely love this book!",
+    "text_original": "I wasn't sure what to expect when I picked this up, but wow it completely blew me away. The writing is vivid, the characters feel real, and I found myself staying up way past midnight just to finish one more chapter. The plot twists were genuinely surprising, which is rare these days. I've already recommended it to three friends.",
+    "text_cleaned": "I wasn't sure what to expect when I picked this up, but wow it completely blew me away. The writing is vivid, the characters feel real, and I found myself staying up way past midnight just to finish one more chapter. The plot twists were genuinely surprising, which is rare these days. I've already r",
+    "chunks": 1,
+    "sentiment": "positive",
+    "sentiment_score": 5,
+    "summary": "Very enthusiastic review praising the writing and plot twists. Reviewer stayed up late to finish and has already recommended it to friends.",
+    "error": null,
+    "url": "http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+  },
+  {
+    "author": "John D.",
+    "rating": 2,
+    "date": "February 3, 2024",
+    "title": "Didn't match the hype",
+    "text_original": "I'd heard so much about this book but honestly found it quite tedious. The first half is incredibly slow, and the main character is hard to root for. I pushed through hoping it would get better but the ending felt rushed and left a lot of threads unresolved. The prose is fine but nothing special. Wouldn't recommend.",
+    "text_cleaned": "I'd heard so much about this book but honestly found it quite tedious. The first half is incredibly slow, and the main character is hard to root for. I pushed through hoping it would get better but the ending felt rushed and left a lot of threads unresolved. The prose is fine but nothing special. Wo",
+    "chunks": 1,
+    "sentiment": "negative",
+    "sentiment_score": 2,
+    "summary": "Negative review citing slow pacing, an unlikeable protagonist, and a rushed ending. Reviewer would not recommend.",
+    "error": null,
+    "url": "http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+  },
+  {
+    "author": "PriyaR",
+    "rating": 4,
+    "date": "March 20, 2024",
+    "title": "Great read, minor issues",
+    "text_original": "Really enjoyed this. The world-building is fantastic and the dialogue is witty. My only complaint is that the middle section drags a bit - a tighter edit would help. The final act more than makes up for it though. Four solid stars.",
+    "text_cleaned": "Really enjoyed this. The world-building is fantastic and the dialogue is witty. My only complaint is that the middle section drags a bit - a tighter edit would help. The final act more than makes up for it though. Four solid stars.",
+    "chunks": 1,
+    "sentiment": "positive",
+    "sentiment_score": 4,
+    "summary": "Mostly positive, liked the world-building and dialogue. Noted the middle section was slow. Strong ending saves it.",
+    "error": null,
+    "url": "http://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html"
+  }
+]
